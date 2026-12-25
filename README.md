@@ -25,7 +25,7 @@
 
 <br/>
 
-## ⚡ About Me
+## About Me
 
 - Building **multi-expert ML pipelines**, **LLM attribution systems**, and **on-device document AI**
 - Exploring **distributed AI infrastructure** — from streaming raw tensors over custom protocols to edge inference
@@ -36,7 +36,7 @@
   <img src="./assets/mascot-divider.svg" width="860" alt="Animated mini neural bot divider" />
 </p>
 
-## 🚀 Featured Projects
+## Featured Projects
 
 <p align="center">
   <a href="https://github.com/saksham483/llm-identifier">
@@ -85,7 +85,7 @@
 
 <br/>
 
-## 🛠️ Tech Stack & Tools
+## Tech Stack & Tools
 
 <div align="center">
 
@@ -163,7 +163,7 @@
 
 <br/>
 
-## 📊 GitHub Activity
+## GitHub Activity
 
 <div align="center">
 
@@ -171,7 +171,7 @@
   Once PROFILE_TOKEN is updated in Settings -> Secrets and variables -> Actions
   with `public_repo` + `read:user` (classic) or read-only Public Repositories (fine-grained),
   re-run the workflow and uncomment the two cards below:
-
+-->
   <p align="center">
     <img src="./profile-summary-card-output/aura/0-profile-details.svg" alt="Profile Details" />
   </p>
@@ -179,7 +179,6 @@
     <img src="./profile-summary-card-output/aura/3-stats.svg" alt="GitHub Stats" />
     <img src="./profile-summary-card-output/aura/4-productive-time.svg" alt="Productive Time" />
   </p>
--->
 
   <p align="center">
     <img src="./profile-summary-card-output/aura/1-repos-per-language.svg" alt="Top Languages by Repo" />
