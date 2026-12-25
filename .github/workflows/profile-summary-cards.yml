@@ -1,26 +1,42 @@
 name: GitHub-Profile-Summary-Cards
 
 on:
-  schedule: # executes every 24 hours
-    - cron: "* */24 * * *"
-  workflow_dispatch: # allows you to run it manually
+  schedule:
+    # Runs once daily at 00:00 UTC (fixes previous "* */24 * * *" 60x/day bug)
+    - cron: "0 0 * * *"
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/profile-summary-cards.yml"
+  workflow_dispatch:
+
+concurrency:
+  group: profile-summary-cards
+  cancel-in-progress: false
+
+permissions:
+  contents: write
 
 jobs:
   build:
     runs-on: ubuntu-latest
     name: generate-github-profile-summary-cards
-    permissions:
-      contents: write
-    
+
     steps:
-      - uses: actions/checkout@v2
-      
-      - uses: vn7n24fzkq/github-profile-summary-cards@release
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate animated Aura profile summary cards
+        uses: vn7n24fzkq/github-profile-summary-cards@release
         env:
-          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN }}
+          # Set PROFILE_TOKEN (classic: public_repo + read:user, or fine-grained: public repos read-only)
+          # in Settings -> Secrets and variables -> Actions to enable 0-profile-details.svg & 3-stats.svg.
+          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || github.token }}
         with:
           USERNAME: saksham483
-          # Using the Tokyonight theme to match your profile
-          THEME: tokyonight 
-          # Auto-push the generated images to your repo
-          COMMIT_MESSAGE: "Update profile summary cards"
+          THEME: aura
+          TIME_ZONE: Asia/Kolkata
+          ANIMATION: load
+          DURATION: "2"
+          COMMIT_MESSAGE: "chore: update profile summary cards"

@@ -1,0 +1,209 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="240" viewBox="0 0 860 240" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="860" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f0e17"/>
+      <stop offset="52%" stop-color="#171426"/>
+      <stop offset="100%" stop-color="#11101d"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#a277ff"/>
+      <stop offset="55%" stop-color="#61ffca"/>
+      <stop offset="100%" stop-color="#ffca85"/>
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="46" y1="90" x2="430" y2="132" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f5f3fa"/>
+      <stop offset="72%" stop-color="#dcd4ff"/>
+      <stop offset="100%" stop-color="#a2f5dc"/>
+    </linearGradient>
+    <radialGradient id="orbViolet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a277ff" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#a277ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbMint" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#61ffca" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#61ffca" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbPeach" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffca85" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#ffca85" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#a277ff" fill-opacity="0.13"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect width="860" height="240" rx="18"/>
+    </clipPath>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <!-- Synapse paths for traveling signal pulses -->
+    <path id="sig1" d="M 580 68 L 680 50 L 780 68"/>
+    <path id="sig2" d="M 580 120 L 680 96 L 780 120"/>
+    <path id="sig3" d="M 580 172 L 680 144 L 780 120"/>
+    <path id="sig4" d="M 580 68 L 680 144 L 780 172"/>
+    <path id="sig5" d="M 580 120 L 680 190 L 780 172"/>
+    <path id="sig6" d="M 580 172 L 680 96 L 780 68"/>
+    <style>
+      .sans { font-family: 'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', ui-monospace, monospace; }
+      .caret { animation: blink 1.05s steps(1, end) infinite; }
+      .pulse-dot { animation: pulse 2.2s ease-in-out infinite; }
+      .orb-a { animation: floatA 9s ease-in-out infinite; }
+      .orb-b { animation: floatB 11s ease-in-out infinite; }
+      .star1 { animation: twinkle 3.6s ease-in-out infinite; }
+      .star2 { animation: twinkle 4.4s ease-in-out 1.1s infinite; }
+      .star3 { animation: twinkle 3.1s ease-in-out 2.0s infinite; }
+      .underline { stroke-dasharray: 210; stroke-dashoffset: 210; animation: draw 1.3s ease-out 0.2s forwards; }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
+      @keyframes floatA { 0%, 100% { transform: translate(0px, 0px); } 50% { transform: translate(-18px, 12px); } }
+      @keyframes floatB { 0%, 100% { transform: translate(0px, 0px); } 50% { transform: translate(16px, -10px); } }
+      @keyframes twinkle { 0%, 100% { opacity: 0.2; } 50% { opacity: 0.95; } }
+      @keyframes draw { to { stroke-dashoffset: 0; } }
+      @media (prefers-reduced-motion: reduce) {
+        .caret, .pulse-dot, .orb-a, .orb-b, .star1, .star2, .star3 { animation: none; }
+        .underline { stroke-dashoffset: 0; animation: none; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="860" height="240" fill="url(#bg)"/>
+    <rect width="860" height="240" fill="url(#dotGrid)"/>
+
+    <!-- Ambient drifting aura orbs -->
+    <circle class="orb-a" cx="700" cy="112" r="190" fill="url(#orbViolet)"/>
+    <circle class="orb-b" cx="170" cy="220" r="175" fill="url(#orbMint)"/>
+    <circle class="orb-b" cx="445" cy="12" r="120" fill="url(#orbPeach)"/>
+
+    <!-- Top accent hairline -->
+    <rect x="0" y="0" width="860" height="3" fill="url(#accent)"/>
+
+    <!-- Twinkling stars -->
+    <g fill="#f5f3fa">
+      <circle class="star1" cx="478" cy="44" r="1.4"/>
+      <circle class="star2" cx="515" cy="186" r="1.3"/>
+      <circle class="star3" cx="430" cy="84" r="1.1"/>
+      <circle class="star2" cx="818" cy="38" r="1.5" fill="#61ffca"/>
+      <circle class="star1" cx="826" cy="202" r="1.2" fill="#ffca85"/>
+      <circle class="star3" cx="352" cy="34" r="1.1" fill="#a277ff"/>
+      <path class="star2" d="M 520 62 l 2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2 z" fill="#ffca85" transform="scale(0.65) translate(280,35)"/>
+    </g>
+
+    <!-- Subtle neural constellation (right side) -->
+    <g stroke="#a277ff" stroke-opacity="0.24" stroke-width="1.2">
+      <!-- L1 -> L2 -->
+      <line x1="580" y1="68" x2="680" y2="50"/>
+      <line x1="580" y1="68" x2="680" y2="96"/>
+      <line x1="580" y1="68" x2="680" y2="144"/>
+      <line x1="580" y1="120" x2="680" y2="50"/>
+      <line x1="580" y1="120" x2="680" y2="96"/>
+      <line x1="580" y1="120" x2="680" y2="144"/>
+      <line x1="580" y1="120" x2="680" y2="190"/>
+      <line x1="580" y1="172" x2="680" y2="96"/>
+      <line x1="580" y1="172" x2="680" y2="144"/>
+      <line x1="580" y1="172" x2="680" y2="190"/>
+      <!-- L2 -> L3 -->
+      <line x1="680" y1="50" x2="780" y2="68" stroke="#61ffca" stroke-opacity="0.24"/>
+      <line x1="680" y1="50" x2="780" y2="120" stroke="#61ffca" stroke-opacity="0.20"/>
+      <line x1="680" y1="96" x2="780" y2="68" stroke="#61ffca" stroke-opacity="0.24"/>
+      <line x1="680" y1="96" x2="780" y2="120" stroke="#61ffca" stroke-opacity="0.24"/>
+      <line x1="680" y1="96" x2="780" y2="172" stroke="#61ffca" stroke-opacity="0.18"/>
+      <line x1="680" y1="144" x2="780" y2="68" stroke="#61ffca" stroke-opacity="0.18"/>
+      <line x1="680" y1="144" x2="780" y2="120" stroke="#61ffca" stroke-opacity="0.24"/>
+      <line x1="680" y1="144" x2="780" y2="172" stroke="#61ffca" stroke-opacity="0.24"/>
+      <line x1="680" y1="190" x2="780" y2="120" stroke="#61ffca" stroke-opacity="0.20"/>
+      <line x1="680" y1="190" x2="780" y2="172" stroke="#61ffca" stroke-opacity="0.24"/>
+    </g>
+
+    <!-- Traveling glowing signal pulses -->
+    <g filter="url(#glow)">
+      <circle r="3" fill="#61ffca">
+        <animateMotion dur="3.4s" repeatCount="indefinite" begin="0s"><mpath href="#sig1"/></animateMotion>
+      </circle>
+      <circle r="2.8" fill="#a277ff">
+        <animateMotion dur="2.9s" repeatCount="indefinite" begin="0.8s"><mpath href="#sig2"/></animateMotion>
+      </circle>
+      <circle r="2.6" fill="#ffca85">
+        <animateMotion dur="3.8s" repeatCount="indefinite" begin="1.5s"><mpath href="#sig3"/></animateMotion>
+      </circle>
+      <circle r="2.6" fill="#82aaff">
+        <animateMotion dur="4.1s" repeatCount="indefinite" begin="0.4s"><mpath href="#sig4"/></animateMotion>
+      </circle>
+      <circle r="2.8" fill="#61ffca">
+        <animateMotion dur="3.3s" repeatCount="indefinite" begin="2.1s"><mpath href="#sig5"/></animateMotion>
+      </circle>
+      <circle r="2.5" fill="#ffca85">
+        <animateMotion dur="3.6s" repeatCount="indefinite" begin="1.2s"><mpath href="#sig6"/></animateMotion>
+      </circle>
+    </g>
+
+    <!-- Neural nodes -->
+    <g>
+      <!-- Layer 1 -->
+      <circle cx="580" cy="68" r="7" fill="#171426" stroke="#a277ff" stroke-width="1.8"/>
+      <circle cx="580" cy="68" r="2.6" fill="#a277ff"/>
+      <circle cx="580" cy="120" r="8" fill="#171426" stroke="#a277ff" stroke-width="2"/>
+      <circle cx="580" cy="120" r="3" fill="#61ffca"/>
+      <circle cx="580" cy="172" r="7" fill="#171426" stroke="#a277ff" stroke-width="1.8"/>
+      <circle cx="580" cy="172" r="2.6" fill="#a277ff"/>
+      <!-- Layer 2 -->
+      <circle cx="680" cy="50" r="6.5" fill="#171426" stroke="#82aaff" stroke-width="1.8"/>
+      <circle cx="680" cy="50" r="2.4" fill="#82aaff"/>
+      <circle cx="680" cy="96" r="8.5" fill="#171426" stroke="#61ffca" stroke-width="2"/>
+      <circle cx="680" cy="96" r="3.2" fill="#61ffca">
+        <animate attributeName="opacity" values="1;0.45;1" dur="2.6s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="680" cy="144" r="8.5" fill="#171426" stroke="#a277ff" stroke-width="2"/>
+      <circle cx="680" cy="144" r="3.2" fill="#a277ff">
+        <animate attributeName="opacity" values="0.5;1;0.5" dur="2.9s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="680" cy="190" r="6.5" fill="#171426" stroke="#82aaff" stroke-width="1.8"/>
+      <circle cx="680" cy="190" r="2.4" fill="#82aaff"/>
+      <!-- Layer 3 -->
+      <circle cx="780" cy="68" r="7" fill="#171426" stroke="#61ffca" stroke-width="1.8"/>
+      <circle cx="780" cy="68" r="2.6" fill="#61ffca"/>
+      <circle cx="780" cy="120" r="9" fill="#171426" stroke="#ffca85" stroke-width="2"/>
+      <circle cx="780" cy="120" r="3.4" fill="#ffca85">
+        <animate attributeName="r" values="2.8;4.1;2.8" dur="2.4s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="780" cy="172" r="7" fill="#171426" stroke="#61ffca" stroke-width="1.8"/>
+      <circle cx="780" cy="172" r="2.6" fill="#61ffca"/>
+    </g>
+
+    <!-- Status pill -->
+    <g>
+      <rect x="46" y="42" width="224" height="27" rx="13.5" fill="#1c182c" fill-opacity="0.9" stroke="#362e54" stroke-width="1"/>
+      <circle class="pulse-dot" cx="63" cy="55.5" r="3.6" fill="#61ffca">
+        <animate attributeName="r" values="3.3;4.3;3.3" dur="2.2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="76" y="59.5" class="mono" font-size="10.5" font-weight="600" fill="#dcd6f2" letter-spacing="1.2">ML &#183; ROBOTICS &#183; SYSTEMS</text>
+    </g>
+
+    <!-- Main display title -->
+    <text x="46" y="122" class="sans" font-size="42" font-weight="800" fill="url(#nameGrad)" letter-spacing="-0.8">Saksham Dhakad</text>
+
+    <!-- Animated accent underline -->
+    <line class="underline" x1="46" y1="138" x2="254" y2="138" stroke="url(#accent)" stroke-width="3.5" stroke-linecap="round"/>
+
+    <!-- Tagline + font-locked blinking block cursor -->
+    <text x="46" y="176" class="mono" font-size="14" fill="#c7c1dd">
+      <tspan fill="#61ffca" font-weight="700">$</tspan><tspan dx="6">Just a neural net optimizing its own weights</tspan><tspan class="caret" fill="#61ffca" dx="5">&#9611;</tspan>
+    </text>
+
+    <!-- Subtle language signature line -->
+    <text x="46" y="206" class="mono" font-size="11" fill="#8d86a8" letter-spacing="0.4">
+      <tspan fill="#a277ff">&#9679;</tspan> Python &#160;
+      <tspan fill="#82aaff">&#9679;</tspan> C++ &#160;
+      <tspan fill="#61ffca">&#9679;</tspan> Kotlin &#160;
+      <tspan fill="#ffca85">&#9679;</tspan> TypeScript
+    </text>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="0.75" y="0.75" width="858.5" height="238.5" rx="17.5" stroke="#2e2944" stroke-width="1.5"/>
+</svg>

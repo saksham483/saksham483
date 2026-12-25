@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="416" height="144" viewBox="0 0 416 144" fill="none">
+  <defs>
+    <linearGradient id="top_parseanything" x1="0" y1="0" x2="416" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#c4a8ff"/>
+      <stop offset="100%" stop-color="#ffca85"/>
+    </linearGradient>
+    <radialGradient id="glow_parseanything" cx="86%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#c4a8ff" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#c4a8ff" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="clip_parseanything">
+      <rect width="416" height="144" rx="14"/>
+    </clipPath>
+    <style>
+      .sans { font-family: 'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', ui-monospace, monospace; }
+      .dot-p { animation: dp 2.6s ease-in-out infinite; }
+      @keyframes dp { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
+      @media (prefers-reduced-motion: reduce) { .dot-p { animation: none; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#clip_parseanything)">
+    <rect width="416" height="144" fill="#15141b"/>
+    <rect width="416" height="144" fill="url(#glow_parseanything)"/>
+    <rect x="0" y="0" width="416" height="3" fill="url(#top_parseanything)"/>
+  </g>
+
+  <rect x="0.75" y="0.75" width="414.5" height="142.5" rx="13.5" stroke="#2e2944" stroke-width="1.3"/>
+
+  <!-- Icon & Title -->
+  <g transform="translate(22, 22)" stroke="#c4a8ff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M4 2h7l4 4v10a1.5 1.5 0 0 1-1.5 1.5h-9.5A1.5 1.5 0 0 1 2.5 16V3.5A1.5 1.5 0 0 1 4 2z"/><path d="M11 2v4h4M6 10h6M6 13h4"/>
+  </g>
+  <text x="48" y="36" class="sans" font-size="16.5" font-weight="700" fill="#f3f1f9" letter-spacing="-0.2">ParseAnything</text>
+
+  <!-- Domain pill -->
+  <rect x="324.0" y="20" width="68.0" height="21" rx="10.5" fill="#1f1b2e" stroke="#c4a8ff" stroke-opacity="0.45" stroke-width="1"/>
+  <circle class="dot-p" cx="335.0" cy="30.5" r="2.8" fill="#ffca85"/>
+  <text x="343.0" y="34" class="mono" font-size="9.2" font-weight="600" fill="#dcd6f2" letter-spacing="0.6">DOC AI</text>
+
+  <!-- Description -->
+  <text x="22" y="65" class="sans" font-size="12.5" fill="#b4aec9">On-device &amp; client-side document pipeline with</text>
+  <text x="22" y="84" class="sans" font-size="12.5" fill="#b4aec9">tables, OCR &amp; provenanced coordinate output.</text>
+
+  <!-- Divider -->
+  <line x1="22" y1="99" x2="394" y2="99" stroke="#262238" stroke-width="1"/>
+
+  <!-- Language -->
+  <circle cx="28" cy="119" r="4.5" fill="#A97BFF"/>
+  <text x="39" y="123" class="sans" font-size="11.5" font-weight="600" fill="#dbd6ec">Kotlin</text>
+
+  <!-- Stack tags -->
+  <rect x="332.8" y="109" width="59.2" height="20" rx="6" fill="#211d30" stroke="#332c4d" stroke-width="0.9"/><text x="362.4" y="122.5" class="mono" font-size="10" fill="#c7c0de" text-anchor="middle">Gemini</text>
+  <rect x="274.8" y="109" width="52.0" height="20" rx="6" fill="#211d30" stroke="#332c4d" stroke-width="0.9"/><text x="300.8" y="122.5" class="mono" font-size="10" fill="#c7c0de" text-anchor="middle">React</text>
+  <rect x="202.4" y="109" width="66.4" height="20" rx="6" fill="#211d30" stroke="#332c4d" stroke-width="0.9"/><text x="235.6" y="122.5" class="mono" font-size="10" fill="#c7c0de" text-anchor="middle">Compose</text>
+</svg>
