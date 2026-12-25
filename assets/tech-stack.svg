@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="488" viewBox="0 0 860 488" fill="none">
+  <title>Tech Stack &amp; Tools — 5 categories, 55 items</title>
+  <defs>
+    <clipPath id="stackClip">
+      <rect width="860" height="488" rx="10"/>
+    </clipPath>
+    <style>
+      .sans { font-family: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#stackClip)">
+    <rect width="860" height="488" fill="#15141b"/>
+    <line x1="252" y1="20" x2="252" y2="468" stroke="#232033" stroke-width="1"/>
+  </g>
+
+  <rect x="0.5" y="0.5" width="859" height="487" rx="9.5" stroke="#29263c" stroke-width="1"/>
+
+  <circle cx="35" cy="22.5" r="2.8" fill="#a09cb0"/>
+  <text x="47" y="26" class="sans" font-size="12.5" font-weight="600" fill="#edecee">Languages</text>
+  <text x="276" y="26" class="sans" font-size="12" font-weight="500" fill="#edecee">Python</text>
+  <text x="414" y="26" class="sans" font-size="12" font-weight="500" fill="#edecee">C++</text>
+  <text x="552" y="26" class="sans" font-size="12" font-weight="400" fill="#a09cb0">C</text>
+  <text x="690" y="26" class="sans" font-size="12" font-weight="500" fill="#edecee">Kotlin</text>
+  <text x="276" y="48" class="sans" font-size="12" font-weight="500" fill="#edecee">TypeScript</text>
+  <text x="414" y="48" class="sans" font-size="12" font-weight="400" fill="#a09cb0">JavaScript</text>
+  <text x="552" y="48" class="sans" font-size="12" font-weight="400" fill="#a09cb0">HTML5</text>
+  <text x="690" y="48" class="sans" font-size="12" font-weight="400" fill="#a09cb0">CSS3</text>
+  <text x="276" y="70" class="sans" font-size="12" font-weight="400" fill="#a09cb0">Shell / Bash</text>
+  <line x1="32" y1="88" x2="828" y2="88" stroke="#232033" stroke-width="1"/>
+  <circle cx="35" cy="110.5" r="2.8" fill="#a277ff"/>
+  <text x="47" y="114" class="sans" font-size="12.5" font-weight="600" fill="#edecee">AI / ML &amp; Computer Vision</text>
+  <text x="276" y="114" class="sans" font-size="12" font-weight="500" fill="#edecee">PyTorch</text>
+  <text x="414" y="114" class="sans" font-size="12" font-weight="500" fill="#edecee">Hugging Face</text>
+  <text x="552" y="114" class="sans" font-size="12" font-weight="500" fill="#edecee">XGBoost</text>
+  <text x="690" y="114" class="sans" font-size="12" font-weight="400" fill="#a09cb0">scikit-learn</text>
+  <text x="276" y="136" class="sans" font-size="12" font-weight="400" fill="#a09cb0">SciPy</text>
+  <text x="414" y="136" class="sans" font-size="12" font-weight="400" fill="#a09cb0">NumPy</text>
+  <text x="552" y="136" class="sans" font-size="12" font-weight="400" fill="#a09cb0">Pandas</text>
+  <text x="690" y="136" class="sans" font-size="12" font-weight="400" fill="#a09cb0">Keras</text>
+  <text x="276" y="158" class="sans" font-size="12" font-weight="500" fill="#edecee">ONNX Runtime</text>
+  <text x="414" y="158" class="sans" font-size="12" font-weight="500" fill="#edecee">OpenCV</text>
+  <text x="552" y="158" class="sans" font-size="12" font-weight="400" fill="#a09cb0">YOLO / Ultralytics</text>
+  <text x="690" y="158" class="sans" font-size="12" font-weight="400" fill="#a09cb0">Gemini API</text>
+  <text x="276" y="180" class="sans" font-size="12" font-weight="400" fill="#a09cb0">SymPy</text>
+  <line x1="32" y1="198" x2="828" y2="198" stroke="#232033" stroke-width="1"/>
+  <circle cx="35" cy="220.5" r="2.8" fill="#82aaff"/>
+  <text x="47" y="224" class="sans" font-size="12.5" font-weight="600" fill="#edecee">Robotics &amp; Embedded</text>
+  <text x="276" y="224" class="sans" font-size="12" font-weight="500" fill="#edecee">ROS 2 Jazzy</text>
+  <text x="414" y="224" class="sans" font-size="12" font-weight="500" fill="#edecee">Gazebo Harmonic</text>
+  <text x="552" y="224" class="sans" font-size="12" font-weight="500" fill="#edecee">ArduPilot / SITL</text>
+  <text x="690" y="224" class="sans" font-size="12" font-weight="500" fill="#edecee">MAVLink</text>
+  <text x="276" y="246" class="sans" font-size="12" font-weight="400" fill="#a09cb0">Raspberry Pi</text>
+  <text x="414" y="246" class="sans" font-size="12" font-weight="400" fill="#a09cb0">Arduino</text>
+  <line x1="32" y1="264" x2="828" y2="264" stroke="#232033" stroke-width="1"/>
+  <circle cx="35" cy="286.5" r="2.8" fill="#61ffca"/>
+  <text x="47" y="290" class="sans" font-size="12.5" font-weight="600" fill="#edecee">Web, Mobile &amp; Backend</text>
+  <text x="276" y="290" class="sans" font-size="12" font-weight="500" fill="#edecee">FastAPI</text>
+  <text x="414" y="290" class="sans" font-size="12" font-weight="500" fill="#edecee">Flask</text>
+  <text x="552" y="290" class="sans" font-size="12" font-weight="500" fill="#edecee">Next.js</text>
+  <text x="690" y="290" class="sans" font-size="12" font-weight="500" fill="#edecee">React</text>
+  <text x="276" y="312" class="sans" font-size="12" font-weight="400" fill="#a09cb0">Tailwind CSS</text>
+  <text x="414" y="312" class="sans" font-size="12" font-weight="500" fill="#edecee">Jetpack Compose</text>
+  <text x="552" y="312" class="sans" font-size="12" font-weight="400" fill="#a09cb0">Android</text>
+  <text x="690" y="312" class="sans" font-size="12" font-weight="400" fill="#a09cb0">SQLAlchemy</text>
+  <text x="276" y="334" class="sans" font-size="12" font-weight="400" fill="#a09cb0">PostgreSQL</text>
+  <text x="414" y="334" class="sans" font-size="12" font-weight="400" fill="#a09cb0">SQLite</text>
+  <text x="552" y="334" class="sans" font-size="12" font-weight="400" fill="#a09cb0">JWT</text>
+  <text x="690" y="334" class="sans" font-size="12" font-weight="400" fill="#a09cb0">Zod</text>
+  <text x="276" y="356" class="sans" font-size="12" font-weight="400" fill="#a09cb0">KaTeX</text>
+  <text x="414" y="356" class="sans" font-size="12" font-weight="400" fill="#a09cb0">Pyodide</text>
+  <line x1="32" y1="374" x2="828" y2="374" stroke="#232033" stroke-width="1"/>
+  <circle cx="35" cy="396.5" r="2.8" fill="#ffca85"/>
+  <text x="47" y="400" class="sans" font-size="12.5" font-weight="600" fill="#edecee">Cloud, DevOps &amp; Tooling</text>
+  <text x="276" y="400" class="sans" font-size="12" font-weight="500" fill="#edecee">AWS</text>
+  <text x="414" y="400" class="sans" font-size="12" font-weight="400" fill="#a09cb0">Google Cloud</text>
+  <text x="552" y="400" class="sans" font-size="12" font-weight="400" fill="#a09cb0">Azure</text>
+  <text x="690" y="400" class="sans" font-size="12" font-weight="500" fill="#edecee">Docker</text>
+  <text x="276" y="422" class="sans" font-size="12" font-weight="500" fill="#edecee">Linux</text>
+  <text x="414" y="422" class="sans" font-size="12" font-weight="500" fill="#edecee">Git</text>
+  <text x="552" y="422" class="sans" font-size="12" font-weight="400" fill="#a09cb0">GitHub Actions</text>
+  <text x="690" y="422" class="sans" font-size="12" font-weight="400" fill="#a09cb0">CMake</text>
+  <text x="276" y="444" class="sans" font-size="12" font-weight="400" fill="#a09cb0">Make</text>
+  <text x="414" y="444" class="sans" font-size="12" font-weight="400" fill="#a09cb0">uv</text>
+  <text x="552" y="444" class="sans" font-size="12" font-weight="400" fill="#a09cb0">pnpm</text>
+  <text x="690" y="444" class="sans" font-size="12" font-weight="400" fill="#a09cb0">pytest</text>
+  <text x="276" y="466" class="sans" font-size="12" font-weight="400" fill="#a09cb0">Vitest</text>
+</svg>
